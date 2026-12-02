@@ -16,8 +16,7 @@
 - **ESP32 & Sensor Connectors:** Preserved all 9 GPIO mappings, 25.40 mm `J1/J2` spacing (with 22.86 mm clone warning), `ESP32_ANTENNA_KEEPOUT`, exact `DHT22` (`1=+, 2=OUT, 3=-`) and `OLED` (`1=GND, 2=VDD, 3=SCK, 4=SDA`) pin orders, and function-labelled `MQ` headers.
 
 ### 3. Verification Status
-- **Completed:** Python S-expression syntax balance, netlist-to-PCB synchronization check, and geometric pre-check.
-- **Pending (Local KiCad 8 Required):** Native KiCad ERC, native KiCad DRC, `B.Cu` zone fill (`B`), 3D inspection, and Gerber/Excellon export.
+- **Verification status:** Native KiCad ERC, native KiCad DRC, `B.Cu` zone fill (`B`), 3D inspection, and Gerber/Excellon export remain to be completed and documented.
 
 ## Rev 1.1-3D (3D Model Assignments)
 - Added portable `${KICAD8_3DMODEL_DIR}` 3D model references (`.wrl`) to all **40** electrical footprints in `ESP32_IoT_Sensor_Node.kicad_pcb` (`R1–R15`, `C1–C10`, `F1`, `Q1`, `Q2`, `D2`, `D3`, `D4`, `BZ1`, `J1–J8`).
@@ -25,4 +24,4 @@
 - **Unassigned / Unavailable Models:**
   - `H1–H4` (`MountingHole_3.2mm_M3`): Mechanical holes (no 3D body).
   - **ESP32 DevKit V1 (30-pin daughterboard):** Not included in KiCad 8's standard `${KICAD8_3DMODEL_DIR}` library; `J1` and `J2` female headers have `PinSocket_1x15_P2.54mm_Vertical.wrl` assigned.
-- **Verification Status:** KiCad 8 is not installed in this environment; 3D Viewer rendering must be visually confirmed locally (`Alt+3` in KiCad 8 PCB Editor).
+- **Verification Status:** 3D Viewer rendering must be visually inspected in KiCad 8 PCB Editor (`Alt+3`).
