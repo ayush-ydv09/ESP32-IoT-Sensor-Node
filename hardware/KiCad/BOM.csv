@@ -1,0 +1,22 @@
+RefDes,Qty,Value,Footprint,Description,Suggested MPN / Notes,DNP
+"J1, J2",2,ESP32_1x15_Female,Connector_PinSocket_2.54mm:PinSocket_1x15_P2.54mm_Vertical,"1x15 Female Header, 2.54mm pitch (removable ESP32 DevKit V1)",Generic 1x15 2.54mm Female Socket (verify 25.4mm row spacing),No
+J3,1,EXT_5V_IN,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal","2-Pin Screw Terminal Block, 5.08mm pitch",Phoenix Contact 1715721 or equivalent,No
+J4,1,DHT22_MOD,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,"1x3 Pin Header, 2.54mm pitch (1=+, 2=OUT, 3=-)",Generic 1x3 2.54mm header/socket,No
+J5,1,OLED_SSD1306,Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical,"1x4 Female Header, 2.54mm pitch (1=GND, 2=VDD, 3=SCK, 4=SDA)",Generic 1x4 2.54mm female socket,No
+"J6, J7, J8",3,MQ_MOD_VERIFY,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,"1x4 Header, 2.54mm pitch (MQ-135, MQ-4, MQ-3) - VERIFY PINOUT",Function-labelled only; confirm VCC/GND/DO/AO before mating,No
+F1,1,PTC_1.1A_Hold,Fuse:Fuse_1206_3216Metric,"Resettable PTC Fuse, 1.1A Hold / 2.2A Trip, >=16V",Littelfuse 1206L110THYR / Bourns MF-MSMF110,No
+Q2,1,AO3401A,Package_TO_SOT_SMD:SOT-23,"P-Channel MOSFET, -30V, -4A, Rds(on)<=50mOhm (Rev-Polarity)",Alpha & Omega AO3401A,No
+Q1,1,MMBT2222A,Package_TO_SOT_SMD:SOT-23,"NPN BJT, 40V, 600mA (Low-side buzzer driver)",ON Semi MMBT2222ALT1G,No
+BZ1,1,Buzzer_5V,Buzzer_Beeper:Buzzer_12x9.5RM7.6,"5V Active Buzzer, 12mm dia, 7.6mm pitch",Generic 5V active magnetic/piezo buzzer (~30mA),No
+D2,1,1N4148W_OPT,Diode_SMD:D_SOD-123,"Fast Switching Diode, 100V, 150mA (Flyback protection)",Populate for electromagnetic buzzer; DNP for piezo,Optional
+D3,1,LED_Green,LED_THT:LED_D5.0mm,5mm Green Status LED (Vf ~2.1V),Standard 5mm Green LED,No
+D4,1,LED_Red,LED_THT:LED_D5.0mm,5mm Red Alert LED (Vf ~1.9V),Standard 5mm Red LED,No
+C2,1,470uF/16V,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,"Aluminum Electrolytic Bulk Capacitor, 470uF, 16V","Nichicon / Panasonic 8mm dia, 3.5mm pitch",No
+"C1, C3, C4, C5, C6, C7, C8, C9, C10",9,100nF,Capacitor_SMD:C_0805_2012Metric,"MLCC Ceramic Capacitor, 100nF, 50V, X7R, 0805",Samsung CL21B104KBCNNNC or equivalent,No
+"R1, R2, R4, R5, R7, R8",6,10k_1%,Resistor_SMD:R_0805_2012Metric,"Thick Film Resistor, 10k Ohm, 1%, 1/8W, 0805 (ADC Dividers)",Yageo RC0805FR-0710KL,No
+"R3, R6, R9, R10",4,1k_1%,Resistor_SMD:R_0805_2012Metric,"Thick Film Resistor, 1k Ohm, 1%, 1/8W, 0805 (RC Filter & BJT Base)",Yageo RC0805FR-071KL,No
+"R11, R15",2,10k,Resistor_SMD:R_0805_2012Metric,"Thick Film Resistor, 10k Ohm, 1%, 1/8W, 0805 (BJT Base Pulldown & PMOS Gate Resistor)",Yageo RC0805FR-0710KL,No
+R12,1,220,Resistor_SMD:R_0805_2012Metric,"Thick Film Resistor, 220 Ohm, 1%, 1/8W, 0805 (Green LED)",Yageo RC0805FR-07220RL,No
+R13,1,270,Resistor_SMD:R_0805_2012Metric,"Thick Film Resistor, 270 Ohm, 1%, 1/8W, 0805 (Red LED)",Yageo RC0805FR-07270RL,No
+R14,1,10k_DNP,Resistor_SMD:R_0805_2012Metric,Optional DHT22 DATA Pull-up (DNP if module has onboard pull-up),Yageo RC0805FR-0710KL,Yes (DNP)
+"H1, H2, H3, H4",4,MountingHole_M3,MountingHole:MountingHole_3.2mm_M3,3.2mm Non-Plated Mounting Hole for M3 Standoffs,Mechanical,N/A

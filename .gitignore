@@ -1,0 +1,12 @@
+# KiCad temporary/editor state
+*.kicad_prl
+*.lck
+fp-info-cache
+*-backups/
+*.bak
+_autosave-*
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
